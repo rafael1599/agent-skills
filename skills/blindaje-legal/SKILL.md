@@ -93,6 +93,7 @@ Leer **sólo** la referencia del chequeo activo:
 | 10 | Reseñas y dark patterns | testimonios, ratings, urgencia, casillas premarcadas | `references/resenas-dark-patterns.md` |
 | 11 | Perú: Ley 29733, Libro de Reclamaciones, precios con IGV | `.pe`, `S/`, `IGV`, dirección en Perú | `references/peru.md` |
 | 12 | Monitoreo de empleados y GPS en segundo plano (EE. UU. / Play) | ponche con foto/GPS o app de choferes/repartidores con `ACCESS_BACKGROUND_LOCATION`, `NSLocationAlways` o `startLocationUpdatesAsync` | `references/monitoreo-empleados.md` |
+| 13 | Mensajería por WhatsApp y SMS (baja por chat) | Twilio, Baileys, WhatsApp Cloud API, Vonage o bots/avisos por SMS o WhatsApp | `references/mensajeria-chat.md` |
 
 Arreglar en el código siguiendo las convenciones del repo (su `CLAUDE.md`, sus
 componentes, su idioma de UI). Texto visible al usuario en el idioma de la app.
