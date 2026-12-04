@@ -92,7 +92,7 @@ Leer **sólo** la referencia del chequeo activo:
 | 9 | Privacidad, términos (9a), borrado de cuenta (9b) | cualquier recogida de datos; 9b con `ios/`, `android/`, Expo, Capacitor | `references/paginas-legales.md` |
 | 10 | Reseñas y dark patterns | testimonios, ratings, urgencia, casillas premarcadas | `references/resenas-dark-patterns.md` |
 | 11 | Perú: Ley 29733, Libro de Reclamaciones, precios con IGV | `.pe`, `S/`, `IGV`, dirección en Perú | `references/peru.md` |
-| 12 | Monitoreo electrónico de empleados (EE. UU.) | ponche o control de horas con foto/GPS en una app interna (la cámara sola no cuenta) | `references/monitoreo-empleados.md` |
+| 12 | Monitoreo de empleados y GPS en segundo plano (EE. UU. / Play) | ponche con foto/GPS o app de choferes/repartidores con `ACCESS_BACKGROUND_LOCATION`, `NSLocationAlways` o `startLocationUpdatesAsync` | `references/monitoreo-empleados.md` |
 
 Arreglar en el código siguiendo las convenciones del repo (su `CLAUDE.md`, sus
 componentes, su idioma de UI). Texto visible al usuario en el idioma de la app.
