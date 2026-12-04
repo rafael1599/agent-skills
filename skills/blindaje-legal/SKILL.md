@@ -89,7 +89,7 @@ Leer **sólo** la referencia del chequeo activo:
 | 6 | DMCA | contenido subido por usuarios (uploads, posts, comentarios) | `references/dmca.md` |
 | 7 | Cookies, consentimiento, CCPA/GPC | analítica, píxeles, `document.cookie` no esencial | `references/cookies-privacidad.md` |
 | 8 | Accesibilidad | cualquier front | `references/accesibilidad.md` |
-| 9 | Privacidad, términos (9a), borrado de cuenta (9b) | cualquier recogida de datos; 9b con `ios/`, `android/`, Expo, Capacitor | `references/paginas-legales.md` |
+| 9 | Privacidad, términos (9a), borrado de cuenta y Data safety (9b) | cualquier recogida de datos; 9b con `ios/`, `android/`, Expo, Capacitor | `references/paginas-legales.md` |
 | 10 | Reseñas y dark patterns | testimonios, ratings, urgencia, casillas premarcadas | `references/resenas-dark-patterns.md` |
 | 11 | Perú: Ley 29733, Libro de Reclamaciones, precios con IGV | `.pe`, `S/`, `IGV`, dirección en Perú | `references/peru.md` |
 | 12 | Monitoreo de empleados y GPS en segundo plano (EE. UU. / Play) | ponche con foto/GPS o app de choferes/repartidores con `ACCESS_BACKGROUND_LOCATION`, `NSLocationAlways` o `startLocationUpdatesAsync` | `references/monitoreo-empleados.md` |
@@ -158,6 +158,9 @@ en «Pendiente del usuario» con la ruta exacta del menú.
 - Contraste que cambia entre corridas (1.34, luego 1.56) = axe midió una animación de
   entrada a medias. Correr con `--chrome-options="force-prefers-reduced-motion"`.
 - `pa11y` 10 pide Node ≥ 22.13.
+- En una SPA con catch-all (`index.html`), un HTTP 200 en `/privacy` o `/delete-account` no
+  prueba que la página exista: comprobar en el router que no redirige a `/login` ni cae en una
+  vista de error.
 - La regla federal Click-to-Cancel **no está vigente** (anulada el 8 jul 2025): citar
   ROSCA y la ley de California, no la regla de la FTC.
 
